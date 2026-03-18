@@ -1,12 +1,12 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "claude-notify",
+  "name": "hey-claude",
   "owner": {
     "name": "Chinmay Kunkikar"
   },
   "plugins": [
     {
-      "name": "claude-notify",
+      "name": "hey-claude",
       "description": "Cross-platform OS notifications when Claude Code needs your attention",
       "source": "..",
       "category": "workflow",

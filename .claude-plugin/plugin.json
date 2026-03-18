@@ -1,12 +1,12 @@
 {
-  "name": "claude-notify",
+  "name": "hey-claude",
   "version": "1.0.0",
   "description": "Cross-platform OS notifications when Claude Code needs your attention. Works on macOS, Linux, and Windows regardless of terminal or IDE.",
   "author": {
     "name": "Chinmay Kunkikar",
     "url": "https://github.com/chinmaykunkikar"
   },
-  "repository": "https://github.com/chinmaykunkikar/claude-notify",
+  "repository": "https://github.com/chinmaykunkikar/hey-claude",
   "license": "MIT",
   "keywords": [
     "notifications",
