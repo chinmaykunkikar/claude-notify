@@ -1,7 +1,7 @@
 {
   "name": "hey-claude",
   "version": "1.0.0",
-  "description": "Cross-platform OS notifications when Claude Code needs your attention. Works on macOS, Linux, and Windows regardless of terminal or IDE.",
+  "description": "Get notified when Claude Code is waiting for you.",
   "author": {
     "name": "Chinmay Kunkikar",
     "url": "https://github.com/chinmaykunkikar"

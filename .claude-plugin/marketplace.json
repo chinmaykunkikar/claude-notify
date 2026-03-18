@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "hey-claude",
-      "description": "Cross-platform OS notifications when Claude Code needs your attention",
+      "description": "Get notified when Claude Code is waiting for you.",
       "source": "..",
       "category": "workflow",
       "tags": ["notifications", "cross-platform", "productivity"],
