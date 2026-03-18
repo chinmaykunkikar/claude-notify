@@ -1,0 +1,19 @@
+{
+  "name": "hey-claude",
+  "version": "1.0.0",
+  "description": "Get notified when Claude Code is waiting for you.",
+  "author": {
+    "name": "Chinmay Kunkikar",
+    "url": "https://github.com/chinmaykunkikar"
+  },
+  "repository": "https://github.com/chinmaykunkikar/hey-claude",
+  "license": "MIT",
+  "keywords": [
+    "notifications",
+    "cross-platform",
+    "macos",
+    "linux",
+    "windows",
+    "hooks"
+  ]
+}

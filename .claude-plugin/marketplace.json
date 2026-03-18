@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "hey-claude",
+  "name": "chinmaykunkikar-hey-claude",
   "owner": {
     "name": "Chinmay Kunkikar"
   },
@@ -8,7 +8,7 @@
     {
       "name": "hey-claude",
       "description": "Get notified when Claude Code is waiting for you.",
-      "source": "..",
+      "source": "./plugins/hey-claude",
       "category": "workflow",
       "tags": ["notifications", "cross-platform", "productivity"],
       "keywords": ["notifications", "macos", "linux", "windows"]
